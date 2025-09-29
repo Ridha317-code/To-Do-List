@@ -15,8 +15,10 @@ This project allows users to:
 ---
 
 ## **Project Screenshot**
-
-![Screenshot](screenshot.png)  
+ss1:
+<img width="1684" height="684" alt="ss1" src="https://github.com/user-attachments/assets/36a130e5-d0d8-4c7d-871a-c971510900bf" />
+ss2:
+<img width="1775" height="806" alt="ss2" src="https://github.com/user-attachments/assets/d9010e0f-4950-4635-ac3e-446e4ef1d4f8" />
 
 ---
 
@@ -52,7 +54,7 @@ This project allows users to:
 
 ## **Project Link**
 
-[View the Project on GitHub](https://github.com/your-username/todo-list)
+https://ridha317-code.github.io/To-Do-List/
 
 ---
 
